@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Birthday Flipbook</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage">
+  <div class="book-wrap">
+    <div class="book" id="book">
+      <div class="spine" aria-hidden="true"></div>
+      <div class="edges" aria-hidden="true"></div>
+
+      <!-- Left hard cover -->
+      <div class="cover left" id="coverL">
+        <div class="cover-title">
+          <div>
+            <h2>Happy Birthday 🎉</h2>
+            <p style="opacity:.8">Wishes & Memories</p>
+          </div>
+          <span class="badge">14/08/2025</span>
+        </div>
+      </div>
+
+      <!-- Right hard cover -->
+      <div class="cover right" id="coverR"></div>
+
+      <!-- Pages stack -->
+      <div class="page" data-idx="1">
+        <div class="front">
+          <h2>🎂 Happy Birthday My Friend!</h2>
+          <p>Wishing you a day filled with joy and laughter.</p>
+          <img src="1.jpg" alt="Birthday Cake" class="photo">
+          <div class="num">1</div>
+        </div>
+        <div class="back">
+          <h2>💐 Stay Blessed</h2>
+          <p>May this year be the best one yet.</p>
+          <img src="ffgd.jpg" alt="Flowers" class="photo">
+          <div class="num">2</div>
+        </div>
+      </div>
+
+      <div class="page" data-idx="2">
+        <div class="front">
+          <h2>🎁 Special Memories</h2>
+          <p>Every moment with you is a treasure.</p>
+          <img src="2.jpg" alt="Gift" class="photo">
+          <div class="num">3</div>
+        </div>
+        <div class="back">
+          <h2>🌟 Shine Bright</h2>
+          <p>Keep chasing your dreams and shining.</p>
+          <img src="img4.jpg" alt="Party" class="photo">
+          <div class="num">4</div>
+        </div>
+      </div>
+
+      <div class="page" data-idx="3">
+        <div class="front">
+          <h2>❤️ Friendship Forever</h2>
+          <p>Thank you for being in my life.</p>
+          <img src="3.jpg" alt="Friends" class="photo">
+          <div class="num">5</div>
+        </div>
+        <div class="back">
+          <h2>🎶 Party Time</h2>
+          <p>Let's make this birthday unforgettable!</p>
+          <img src="img6.jpg" alt="Music" class="photo">
+          <div class="num">6</div>
+        </div>
+      </div>
+
+      <div class="page" data-idx="4">
+        <div class="front">
+          <h2>🥳 Cheers to You!</h2>
+          <p>Another amazing year ahead.</p>
+          <img src="4.jpg" alt="Cheers" class="photo">
+          <div class="num">7</div>
+        </div>
+        <div class="back">
+          <h2>🎉 The End</h2>
+          <p>Happy Birthday once again!</p>
+          <img src="img8.jpg" alt="Fireworks" class="photo">
+          <div class="num">8</div>
+        
+         <div class="back">
+          <h2>🎉 The End</h2>
+          <p>Happy Birthday once again!</p>
+          <div class="num">9</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn" id="btnClose" title="Close book (Home)">Close</button>
+    <button class="btn" id="btnPrev" title="Previous (←)">◀ Prev</button>
+    <button class="btn" id="btnNext" title="Next (→)">Next ▶</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
